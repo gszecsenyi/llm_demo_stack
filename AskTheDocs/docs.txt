@@ -1,0 +1,23 @@
+# Sample Documentation (docs.txt)
+
+Project: AskTheDocs
+
+Description:
+AskTheDocs is a demo application that allows users to query documentation files using natural language.
+
+Features:
+- Load documentation from text files
+- Answer user questions based on the documentation
+- Simple command-line interface
+
+Usage:
+1. Place your documentation in docs.txt
+2. Run application.py
+3. Ask questions about the documentation
+
+Example:
+User: What is AskTheDocs?
+App: AskTheDocs is a demo application that allows users to query documentation files using natural language.
+
+Contact:
+For support, contact: support@example.com
